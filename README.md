@@ -61,6 +61,8 @@ The `telemetry_samples/live_telemetry_sample.json` file contains real IoT Hub me
 
 Zero missed falls — critical for patient safety.
 
+> ⚠️ **Important caveat:** These results are on the SisFall benchmark dataset under controlled lab conditions, where fall motions are exaggerated and clearly distinct from ADLs. Real-world performance will be lower due to distribution shift, irregular movement patterns in elderly users, and sensor placement variation. Edge cases identified during testing — rapid sit-down (15% false alarm rate) and jumping (5% false alarm rate) — would occur more frequently in real deployment and are not captured in these metrics.
+
 ---
 
 ## Machine Learning
