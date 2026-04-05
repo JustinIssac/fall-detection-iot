@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Full dataset (download separately)
+data/SisFall_dataset/
+data/combined_sisfall.csv
+
+# Azure credentials — NEVER commit these
+automl_driver.py
+deployment.json
+deployment_operations.json
+*.json.secret
+config.json
+
+# Power BI source (binary)
+*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
